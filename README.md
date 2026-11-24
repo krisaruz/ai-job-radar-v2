@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-11-23 21:03 | 岗位总数: **121**
+> 更新时间: 2026-11-24 10:54 | 岗位总数: **122**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,10 +12,10 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 22 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 40 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 34 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 36 |
 
 ## 各公司岗位
 
@@ -40,14 +40,13 @@ _AI/Agent产品 1_
 | --- | --- | --- | --- |
 | [高级产品经理（AIOS / OS Agent方向）](https://hr.vivo.com/job-detail?_irjid=M2088102587796488194) | AI/Agent产品 | 深圳 | OS产品部 |
 
-### [商汤](jobs/商汤.md)（3 个岗位）
+### [商汤](jobs/商汤.md)（2 个岗位）
 
-_Agent评测 2 / AI/Agent产品 1_
+_AI/Agent产品 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7654939204527589658/detail) | Agent评测 | 北京 | 设计 |
-| [研究院-AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7652299407749433642/detail) | Agent评测 | 北京 | 设计 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
 
 ### [字节跳动](jobs/字节跳动.md)（1 个岗位）
@@ -66,14 +65,13 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [AI测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7688937643912497449/detail) | 大模型/AI测试 | 北京 | 手机部 |
 
-### [小红书](jobs/小红书.md)（8 个岗位）
+### [小红书](jobs/小红书.md)（7 个岗位）
 
-_Agent评测 8_
+_Agent评测 7_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [AI 评测平台 Leader](https://job.xiaohongshu.com/social/position/21976) | Agent评测 | 上海 | 后端开发 |
-| [AI 评测技术专家](https://job.xiaohongshu.com/social/position/22973) | Agent评测 | 上海 | 后端开发 |
 | [Agent 评估与进化工程师 - Agent Evaluation & Evolution Engineer](https://job.xiaohongshu.com/social/position/21896) | Agent评测 | 北京 | 机器学习平台 |
 | [Agent 评测 Leader（通用 Harness / 评测平台）](https://job.xiaohongshu.com/social/position/23059) | Agent评测 | 北京 | 后端开发 |
 | [Dots-大模型能力评测师](https://job.xiaohongshu.com/social/position/22455) | Agent评测 | 北京 | 大模型 |
@@ -89,9 +87,9 @@ _测试开发(AI方向) 1_
 | --- | --- | --- | --- |
 | [AI测试开发](https://poizon.jobs.feishu.cn/index/position/7652265793619462451/detail) | 测试开发(AI方向) | 上海 | 研发 |
 
-### [快手](jobs/快手.md)（12 个岗位）
+### [快手](jobs/快手.md)（13 个岗位）
 
-_Agent评测 8 / 测试开发(AI方向) 2 / 大模型/AI测试 1 / AI/Agent产品 1_
+_Agent评测 8 / 测试开发(AI方向) 2 / AI/Agent产品 2 / 大模型/AI测试 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -106,6 +104,7 @@ _Agent评测 8 / 测试开发(AI方向) 2 / 大模型/AI测试 1 / AI/Agent产�
 | [训练数据质量评测专家 -【可灵AI】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/32325) | Agent评测 |  |  |
 | [音视频大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/32797) | Agent评测 |  |  |
 | [音频大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29965) | Agent评测 |  |  |
+| [AIGC产品经理（号生态方向）-【生活服务】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/28798) | AI/Agent产品 |  |  |
 | [大模型产品经理 （AI Coding / Agentic 方向）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30282) | AI/Agent产品 |  |  |
 
 ### [携程](jobs/携程.md)（3 个岗位）
@@ -172,15 +171,16 @@ _AI/Agent产品 10 / Agent评测 6 / 测试开发(AI方向) 5 / 大模型/AI测�
 | [商家Ai agent产品经理（J99223）](https://talent.baidu.com/jobs/detail/SOCIAL/67a90a79-47ef-4c18-9191-90bd608f4048) | AI/Agent产品 | 北京 | 产品 |
 | [视频Agent产品经理（J106905）](https://talent.baidu.com/jobs/detail/SOCIAL/ea51dedb-3b9e-4c85-95ed-a6b00fccfe0f) | AI/Agent产品 | 北京 | 产品 |
 
-### [科大讯飞](jobs/科大讯飞.md)（7 个岗位）
+### [科大讯飞](jobs/科大讯飞.md)（8 个岗位）
 
-_大模型/AI测试 5 / 测试开发(AI方向) 1 / Agent评测 1_
+_大模型/AI测试 6 / 测试开发(AI方向) 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [AI研究院-AI算法测试工程师](https://iflytek.zhiye.com/4/detail?jobAdId=e587ad7b-5d66-4519-97af-eab6cd593fec) | 大模型/AI测试 |  |  |
 | [中级系统测试工程师](https://iflytek.zhiye.com/4/detail?jobAdId=a582272d-f2e9-4357-8aba-d8dc195e22b5) | 大模型/AI测试 |  |  |
 | [词元星火-中级测试技术工程师(J13595)](https://iflytek.zhiye.com/4/detail?jobAdId=c77e15b9-c8e1-4dac-82bd-8ed85f4aea8a) | 大模型/AI测试 |  |  |
+| [语音与多模态交互测试工程师(J15018)](https://iflytek.zhiye.com/4/detail?jobAdId=8d65a479-7a8f-4532-81ed-83b815b6b42e) | 大模型/AI测试 |  |  |
 | [高级AI测试工程师(J12757)](https://iflytek.zhiye.com/4/detail?jobAdId=c7313bc8-a3cc-4fb5-8e5c-18f125a74ed4) | 大模型/AI测试 |  |  |
 | [高级AI测试工程师(J13010)](https://iflytek.zhiye.com/4/detail?jobAdId=b42f0a13-f47d-40ab-a253-1cd05beb8abf) | 大模型/AI测试 |  |  |
 | [AI算法测试开发工程师（大量HC）(J13365)](https://iflytek.zhiye.com/4/detail?jobAdId=bdb63a08-7b4b-4415-9e3b-84b78e6c3e87) | 测试开发(AI方向) |  |  |
@@ -270,15 +270,16 @@ _大模型/AI测试 1 / AI/Agent产品 1_
 | [AI 测试工程师](https://01ai.jobs.feishu.cn/index/position/7686751993624807722/detail) | 大模型/AI测试 | 北京 | 互联网 / 电子 / 网游 |
 | [AI产品经理（Agent平台方向）](https://01ai.jobs.feishu.cn/index/position/7665551405742934291/detail) | AI/Agent产品 | 北京 | 产品 / 策划 / 项目 |
 
-### [面壁智能](jobs/面壁智能.md)（3 个岗位）
+### [面壁智能](jobs/面壁智能.md)（4 个岗位）
 
-_测试开发(AI方向) 1 / AI/Agent产品 1 / Agent评测 1_
+_AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [Agent 测试开发工程师](https://modelbest.jobs.feishu.cn/career/position/7708693067117496617/detail) | 测试开发(AI方向) | 北京 |  |
 | [大模型评测算法工程师](https://modelbest.jobs.feishu.cn/career/position/7691153881972410660/detail) | Agent评测 | 北京 |  |
 | [Agent 客户交付产品经理](https://modelbest.jobs.feishu.cn/career/position/7706460423302252851/detail) | AI/Agent产品 | 北京 |  |
+| [Agent 策略产品](https://modelbest.jobs.feishu.cn/career/position/7711659493369383218/detail) | AI/Agent产品 | 北京 |  |
 
 ---
 
@@ -288,11 +289,11 @@ _测试开发(AI方向) 1 / AI/Agent产品 1 / Agent评测 1_
 | --- | --- |
 | 北京 | 60 |
 | 深圳 | 18 |
-| 上海 | 11 |
+| 上海 | 10 |
 | 杭州 | 5 |
 | 广州 | 4 |
 | Shanghai | 3 |
 
 ---
 
-*数据自动采集，更新于 2026-11-23 21:03。仅供求职参考。*
+*数据自动采集，更新于 2026-11-24 10:54。仅供求职参考。*
