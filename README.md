@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-11-26 09:23 | 岗位总数: **121**
+> 更新时间: 2026-11-26 19:04 | 岗位总数: **121**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,9 +13,9 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 22 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 21 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 35 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 36 |
 
 ## 各公司岗位
 
@@ -81,9 +81,9 @@ _测试开发(AI方向) 1_
 | --- | --- | --- | --- |
 | [AI测试开发](https://poizon.jobs.feishu.cn/index/position/7652265793619462451/detail) | 测试开发(AI方向) | 上海 | 研发 |
 
-### [快手](jobs/快手.md)（12 个岗位）
+### [快手](jobs/快手.md)（13 个岗位）
 
-_Agent评测 8 / 测试开发(AI方向) 2 / 大模型/AI测试 1 / AI/Agent产品 1_
+_Agent评测 8 / 测试开发(AI方向) 2 / AI/Agent产品 2 / 大模型/AI测试 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -99,6 +99,7 @@ _Agent评测 8 / 测试开发(AI方向) 2 / 大模型/AI测试 1 / AI/Agent产�
 | [音视频大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/32797) | Agent评测 |  |  |
 | [音频大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29965) | Agent评测 |  |  |
 | [AIGC产品经理（号生态方向）-【生活服务】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/28798) | AI/Agent产品 |  |  |
+| [大模型产品经理 （AI Coding / Agentic 方向）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30282) | AI/Agent产品 |  |  |
 
 ### [携程](jobs/携程.md)（3 个岗位）
 
@@ -234,16 +235,15 @@ _Agent评测 1 / 测试开发(AI方向) 1 / 大模型/AI测试 1_
 | [平台测试开发工程师](https://lilithgames.jobs.feishu.cn/career/position/7688674315667261715/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [游戏评测负责人](https://lilithgames.jobs.feishu.cn/career/position/7709813136144566569/detail) | Agent评测 | 上海 | 战略 / 投资 |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（12 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（11 个岗位）
 
-_AI/Agent产品 6 / 大模型/AI测试 3 / Agent评测 2 / 测试开发(AI方向) 1_
+_AI/Agent产品 6 / 大模型/AI测试 3 / Agent评测 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [千问事业部-AI应用&Agent测试专家-杭州/上海/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100010700004) | 大模型/AI测试 | 深圳 |  |
 | [千问事业部-测试Agent&平台开发专家-杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100013260019) | 大模型/AI测试 | 杭州 |  |
 | [千问事业部-近场通信测试专家-杭州/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100058060003) | 大模型/AI测试 | 深圳 |  |
-| [智元科技-测试开发工程师-广州](https://talent.quark.cn/off-campus/position-detail?positionId=100052580004) | 测试开发(AI方向) | 广州 |  |
 | [千问事业部-AI agent评测平台产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100033200001) | Agent评测 | 北京 |  |
 | [千问事业部-内容安全自动化评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640025) | Agent评测 | 北京 |  |
 | [千问事业部-AI agent产品经理-消费决策方向](https://talent.quark.cn/off-campus/position-detail?positionId=100041880001) | AI/Agent产品 | 北京 |  |
@@ -283,9 +283,9 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 | 深圳 | 18 |
 | 上海 | 11 |
 | 杭州 | 5 |
-| 广州 | 4 |
+| 广州 | 3 |
 | Shanghai | 3 |
 
 ---
 
-*数据自动采集，更新于 2026-11-26 09:23。仅供求职参考。*
+*数据自动采集，更新于 2026-11-26 19:04。仅供求职参考。*
