@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-11-26 19:04 | 岗位总数: **121**
+> 更新时间: 2026-11-27 09:36 | 岗位总数: **122**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,7 +13,7 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 21 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 22 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 36 |
 
@@ -124,13 +124,14 @@ _AI/Agent产品 2 / Agent评测 2 / 大模型/AI测试 1 / 测试开发(AI方向
 | [Agent产品经理](https://zhipu-ai.jobs.feishu.cn/index/position/7543148963412904246/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 | [高级产品经理(ToB Agent方向)-北京](https://zhipu-ai.jobs.feishu.cn/index/position/7574686492305770758/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 
-### [滴滴](jobs/滴滴.md)（4 个岗位）
+### [滴滴](jobs/滴滴.md)（5 个岗位）
 
-_测试开发(AI方向) 3 / Agent评测 1_
+_测试开发(AI方向) 4 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [资深服务端测试开发工程师-质量AI](https://talent.didiglobal.com/social/p/66003) | 测试开发(AI方向) | 北京 | Artificial Intelligence |
+| [资深测试开发工程师](https://talent.didiglobal.com/social/p/67618) | 测试开发(AI方向) | 北京 | Food Tech |
 | [高级/资深软件测试开发工程师](https://talent.didiglobal.com/social/p/67449) | 测试开发(AI方向) | 北京 | 增长技术 |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | 体验技术 |
@@ -198,9 +199,9 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
 
-### [腾讯](jobs/腾讯.md)（20 个岗位）
+### [腾讯](jobs/腾讯.md)（21 个岗位）
 
-_AI/Agent产品 7 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 4_
+_AI/Agent产品 8 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 4_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -219,6 +220,7 @@ _AI/Agent产品 7 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向
 | [腾讯云-AI Infra评测高级工程师](http://careers.tencent.com/jobdesc.html?postId=2095048211722059776) | Agent评测 | 深圳 | CSIG |
 | [AI产品经理-AI平台（Agent）方向](http://careers.tencent.com/jobdesc.html?postId=2088450750270324736) | AI/Agent产品 | 深圳 | CDG |
 | [WorkBuddy-Agent Harness 策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2098252455568654336) | AI/Agent产品 | 深圳 | CSIG |
+| [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | AI/Agent产品 | 深圳 | CSIG |
 | [增长产品经理（AI/Agent 方向）](http://careers.tencent.com/jobdesc.html?postId=2089943379306786816) | AI/Agent产品 | 深圳 | PCG |
 | [服务Agent产品经理](http://careers.tencent.com/jobdesc.html?postId=2113112723431796736) | AI/Agent产品 | 深圳 | CSIG |
 | [腾讯云-Agent Runtime高级技术产品经理(北京/深圳)](http://careers.tencent.com/jobdesc.html?postId=2115025978001637376) | AI/Agent产品 | 深圳 | CSIG |
@@ -235,9 +237,9 @@ _Agent评测 1 / 测试开发(AI方向) 1 / 大模型/AI测试 1_
 | [平台测试开发工程师](https://lilithgames.jobs.feishu.cn/career/position/7688674315667261715/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [游戏评测负责人](https://lilithgames.jobs.feishu.cn/career/position/7709813136144566569/detail) | Agent评测 | 上海 | 战略 / 投资 |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（11 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（10 个岗位）
 
-_AI/Agent产品 6 / 大模型/AI测试 3 / Agent评测 2_
+_AI/Agent产品 5 / 大模型/AI测试 3 / Agent评测 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -247,7 +249,6 @@ _AI/Agent产品 6 / 大模型/AI测试 3 / Agent评测 2_
 | [千问事业部-AI agent评测平台产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100033200001) | Agent评测 | 北京 |  |
 | [千问事业部-内容安全自动化评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640025) | Agent评测 | 北京 |  |
 | [千问事业部-AI agent产品经理-消费决策方向](https://talent.quark.cn/off-campus/position-detail?positionId=100041880001) | AI/Agent产品 | 北京 |  |
-| [千问事业部-AI 产品经理 - 千问语音Agent-北京/杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100010900011) | AI/Agent产品 | 北京 |  |
 | [千问事业部-AIGC产品专家-北京/广州](https://talent.quark.cn/off-campus/position-detail?positionId=100048440008) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Agent 产品专家-AI 办公场景-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640019) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
@@ -280,7 +281,7 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 | 城市 | 岗位数 |
 | --- | --- |
 | 北京 | 58 |
-| 深圳 | 18 |
+| 深圳 | 19 |
 | 上海 | 11 |
 | 杭州 | 5 |
 | 广州 | 3 |
@@ -288,4 +289,4 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 ---
 
-*数据自动采集，更新于 2026-11-26 19:04。仅供求职参考。*
+*数据自动采集，更新于 2026-11-27 09:36。仅供求职参考。*
