@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-11-30 22:06 | 岗位总数: **119**
+> 更新时间: 2026-12-01 17:10 | 岗位总数: **117**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,7 +13,7 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 22 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 37 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 34 |
 
@@ -114,21 +114,18 @@ _AI/Agent产品 2 / Agent评测 2 / 大模型/AI测试 1 / 测试开发(AI方向
 | [Agent产品经理](https://zhipu-ai.jobs.feishu.cn/index/position/7543148963412904246/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 | [高级产品经理(ToB Agent方向)-北京](https://zhipu-ai.jobs.feishu.cn/index/position/7574686492305770758/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 
-### [滴滴](jobs/滴滴.md)（5 个岗位）
+### [滴滴](jobs/滴滴.md)（2 个岗位）
 
-_测试开发(AI方向) 4 / Agent评测 1_
+_测试开发(AI方向) 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [资深服务端测试开发工程师-质量AI](https://talent.didiglobal.com/social/p/66003) | 测试开发(AI方向) | 北京 | Artificial Intelligence |
 | [资深测试开发工程师](https://talent.didiglobal.com/social/p/67618) | 测试开发(AI方向) | 北京 | Food Tech |
-| [高级/资深软件测试开发工程师](https://talent.didiglobal.com/social/p/67449) | 测试开发(AI方向) | 北京 | 增长技术 |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
-| [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | 体验技术 |
 
-### [百度](jobs/百度.md)（22 个岗位）
+### [百度](jobs/百度.md)（23 个岗位）
 
-_AI/Agent产品 10 / Agent评测 6 / 测试开发(AI方向) 5 / 大模型/AI测试 1_
+_AI/Agent产品 10 / Agent评测 7 / 测试开发(AI方向) 5 / 大模型/AI测试 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -144,8 +141,9 @@ _AI/Agent产品 10 / Agent评测 6 / 测试开发(AI方向) 5 / 大模型/AI测�
 | [大模型智能标注与智能评测算法工程师（全模态方向）（J105943）](https://talent.baidu.com/jobs/detail/SOCIAL/2c5cdcb2-6c43-4f83-9012-a49d29bc6aa2) | Agent评测 | 北京 | 技术 |
 | [大模型评测工程师（J98467）](https://talent.baidu.com/jobs/detail/SOCIAL/34191123-fa6b-4ddb-b503-409f6f9c5673) | Agent评测 | 北京 | 技术 |
 | [大模型评测算法工程师（J100902）](https://talent.baidu.com/jobs/detail/SOCIAL/24c9e591-75c8-42bd-b531-522b53fc47ac) | Agent评测 | 北京 | 技术 |
+| [库库日常高级评测产品经理（J107696）](https://talent.baidu.com/jobs/detail/SOCIAL/080670d6-3104-46af-9783-b1efe4e87be0) | Agent评测 | 北京 | 产品 |
 | [AI Agent产品经理（J105400）](https://talent.baidu.com/jobs/detail/SOCIAL/34a6f0bf-8068-4e39-9337-e3d4cc6d708f) | AI/Agent产品 | 北京 | 产品 |
-| [AI Agent产品经理（J106491）](https://talent.baidu.com/jobs/detail/SOCIAL/ac9ef733-b95f-4f47-a68c-e754e61934c0) | AI/Agent产品 | 北京 | 产品 |
+| [AI 产品经理（私域Agent 方向）（J98474）](https://talent.baidu.com/jobs/detail/SOCIAL/037e198c-d1db-4607-9a68-041d04e309c4) | AI/Agent产品 | 北京 | 产品 |
 | [Agent产品经理（电商方向）（J99416）](https://talent.baidu.com/jobs/detail/SOCIAL/bfc48fb5-5eee-46b7-a03f-5e8529b49277) | AI/Agent产品 | 北京 | 产品 |
 | [Agent增长产品经理（J107145）](https://talent.baidu.com/jobs/detail/SOCIAL/63fa44f8-d1ec-4e4c-b49b-d1744eb7e4a9) | AI/Agent产品 | 北京 | 产品 |
 | [agent产品（J101151）](https://talent.baidu.com/jobs/detail/SOCIAL/dd312460-ab60-4dde-ad83-2d89e206c6de) | AI/Agent产品 | 北京 | 产品 |
@@ -270,7 +268,7 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 58 |
+| 北京 | 56 |
 | 深圳 | 19 |
 | 上海 | 11 |
 | 杭州 | 5 |
@@ -279,4 +277,4 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 ---
 
-*数据自动采集，更新于 2026-11-30 22:06。仅供求职参考。*
+*数据自动采集，更新于 2026-12-01 17:10。仅供求职参考。*
