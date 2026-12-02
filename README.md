@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-01 17:10 | 岗位总数: **117**
+> 更新时间: 2026-12-02 06:35 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,7 +12,7 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 37 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 34 |
@@ -46,7 +46,7 @@ _AI/Agent产品 1 / 大模型/AI测试 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [车舱软件测试工程师](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 大模型/AI测试 | 上海 | 测试 |
+| [测试工程师（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 大模型/AI测试 | 上海 | 测试 |
 | [AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7654939204527589658/detail) | Agent评测 | 北京 | 设计 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
 
@@ -225,14 +225,13 @@ _Agent评测 1 / 测试开发(AI方向) 1 / 大模型/AI测试 1_
 | [平台测试开发工程师](https://lilithgames.jobs.feishu.cn/career/position/7688674315667261715/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [游戏评测负责人](https://lilithgames.jobs.feishu.cn/career/position/7709813136144566569/detail) | Agent评测 | 上海 | 战略 / 投资 |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（10 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（9 个岗位）
 
-_AI/Agent产品 5 / 大模型/AI测试 3 / Agent评测 2_
+_AI/Agent产品 5 / Agent评测 2 / 大模型/AI测试 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [千问事业部-AI应用&Agent测试专家-杭州/上海/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100010700004) | 大模型/AI测试 | 深圳 |  |
-| [千问事业部-测试Agent&平台开发专家-杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100013260019) | 大模型/AI测试 | 杭州 |  |
 | [千问事业部-近场通信测试专家-杭州/深圳](https://talent.quark.cn/off-campus/position-detail?positionId=100058060003) | 大模型/AI测试 | 深圳 |  |
 | [千问事业部-AI agent评测平台产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100033200001) | Agent评测 | 北京 |  |
 | [千问事业部-内容安全自动化评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640025) | Agent评测 | 北京 |  |
@@ -271,10 +270,10 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 | 北京 | 56 |
 | 深圳 | 19 |
 | 上海 | 11 |
-| 杭州 | 5 |
+| 杭州 | 4 |
 | 广州 | 3 |
 | Shanghai | 3 |
 
 ---
 
-*数据自动采集，更新于 2026-12-01 17:10。仅供求职参考。*
+*数据自动采集，更新于 2026-12-02 06:35。仅供求职参考。*
