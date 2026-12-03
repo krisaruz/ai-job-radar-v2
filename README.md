@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-02 22:34 | 岗位总数: **116**
+> 更新时间: 2026-12-03 11:09 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,20 +12,19 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 37 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 34 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 19 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
 
-### [MiniMax](jobs/MiniMax.md)（6 个岗位）
+### [MiniMax](jobs/MiniMax.md)（5 个岗位）
 
-_AI/Agent产品 3 / Agent评测 2 / 测试开发(AI方向) 1_
+_AI/Agent产品 3 / Agent评测 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [Agent测试开发工程师-支付](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7651601796775069971/detail) | 测试开发(AI方向) | 北京 | 测试 |
 | [大模型评测工程师](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7699463049644443940/detail) | Agent评测 | 北京 | 研发 |
 | [大模型评测研究员](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7637364748019583275/detail) | Agent评测 | 北京 | 算法 |
 | [AIGC产品经理](https://vrfi1sk8a0.jobs.feishu.cn/index/position/7520549080461887785/detail) | AI/Agent产品 | 上海 | 产品经理 |
@@ -49,6 +48,14 @@ _AI/Agent产品 1 / 大模型/AI测试 1 / Agent评测 1_
 | [测试工程师（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 大模型/AI测试 | 上海 | 测试 |
 | [AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7654939204527589658/detail) | Agent评测 | 北京 | 设计 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
+
+### [小米](jobs/小米.md)（1 个岗位）
+
+_大模型/AI测试 1_
+
+| 岗位 | 方向 | 城市 | 部门 |
+| --- | --- | --- | --- |
+| [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712381330793449755/detail) | 大模型/AI测试 | 南京 | 互联网业务部 |
 
 ### [小红书](jobs/小红书.md)（7 个岗位）
 
@@ -114,14 +121,15 @@ _AI/Agent产品 2 / Agent评测 2 / 大模型/AI测试 1 / 测试开发(AI方向
 | [Agent产品经理](https://zhipu-ai.jobs.feishu.cn/index/position/7543148963412904246/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 | [高级产品经理(ToB Agent方向)-北京](https://zhipu-ai.jobs.feishu.cn/index/position/7574686492305770758/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 
-### [滴滴](jobs/滴滴.md)（2 个岗位）
+### [滴滴](jobs/滴滴.md)（3 个岗位）
 
-_测试开发(AI方向) 2_
+_测试开发(AI方向) 2 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [资深测试开发工程师](https://talent.didiglobal.com/social/p/67618) | 测试开发(AI方向) | 北京 | Food Tech |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
+| [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | AI CXaaS |
 
 ### [百度](jobs/百度.md)（23 个岗位）
 
@@ -187,9 +195,9 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
 
-### [腾讯](jobs/腾讯.md)（21 个岗位）
+### [腾讯](jobs/腾讯.md)（20 个岗位）
 
-_AI/Agent产品 8 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 4_
+_AI/Agent产品 7 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 4_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -206,7 +214,6 @@ _AI/Agent产品 8 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向
 | [微信小程序-大模型评测工程师-智能体方向](http://careers.tencent.com/jobdesc.html?postId=2089604837229641728) | Agent评测 | 广州 | WXG |
 | [混元多模态大模型评测（北京/上海/深圳）](http://careers.tencent.com/jobdesc.html?postId=1997884330793394176) | Agent评测 | 深圳 | TEG |
 | [腾讯云-AI Infra评测高级工程师](http://careers.tencent.com/jobdesc.html?postId=2095048211722059776) | Agent评测 | 深圳 | CSIG |
-| [AI产品经理-AI平台（Agent）方向](http://careers.tencent.com/jobdesc.html?postId=2088450750270324736) | AI/Agent产品 | 深圳 | CDG |
 | [WorkBuddy-Agent Harness 策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2098252455568654336) | AI/Agent产品 | 深圳 | CSIG |
 | [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | AI/Agent产品 | 深圳 | CSIG |
 | [增长产品经理（AI/Agent 方向）](http://careers.tencent.com/jobdesc.html?postId=2089943379306786816) | AI/Agent产品 | 深圳 | PCG |
@@ -268,12 +275,13 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 | 城市 | 岗位数 |
 | --- | --- |
 | 北京 | 56 |
-| 深圳 | 19 |
+| 深圳 | 18 |
 | 上海 | 11 |
 | 杭州 | 4 |
 | 广州 | 3 |
 | Shanghai | 3 |
+| 南京 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-02 22:34。仅供求职参考。*
+*数据自动采集，更新于 2026-12-03 11:09。仅供求职参考。*
