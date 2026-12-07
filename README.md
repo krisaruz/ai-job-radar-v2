@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-06 17:54 | 岗位总数: **115**
+> 更新时间: 2026-12-07 09:34 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -15,7 +15,7 @@
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 27 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 18 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 32 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
 
@@ -196,9 +196,9 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
 
-### [腾讯](jobs/腾讯.md)（19 个岗位）
+### [腾讯](jobs/腾讯.md)（20 个岗位）
 
-_AI/Agent产品 7 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 3_
+_AI/Agent产品 8 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向) 3_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -216,6 +216,7 @@ _AI/Agent产品 7 / Agent评测 5 / 大模型/AI测试 4 / 测试开发(AI方向
 | [腾讯云-AI Infra评测高级工程师](http://careers.tencent.com/jobdesc.html?postId=2095048211722059776) | Agent评测 | 深圳 | CSIG |
 | [WorkBuddy-Agent Harness 策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2098252455568654336) | AI/Agent产品 | 深圳 | CSIG |
 | [WorkBuddy-Agent Harness策略产品经理](http://careers.tencent.com/jobdesc.html?postId=2123589033367093248) | AI/Agent产品 | 深圳 | CSIG |
+| [元宝-AI策略产品经理-Agent方向](http://careers.tencent.com/jobdesc.html?postId=2038573214170509312) | AI/Agent产品 | 北京 | CSIG |
 | [增长产品经理（AI/Agent 方向）](http://careers.tencent.com/jobdesc.html?postId=2089943379306786816) | AI/Agent产品 | 深圳 | PCG |
 | [服务Agent产品经理](http://careers.tencent.com/jobdesc.html?postId=2113112723431796736) | AI/Agent产品 | 深圳 | CSIG |
 | [腾讯云-Agent Runtime高级技术产品经理(北京/深圳)](http://careers.tencent.com/jobdesc.html?postId=2115025978001637376) | AI/Agent产品 | 深圳 | CSIG |
@@ -273,7 +274,7 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 54 |
+| 北京 | 55 |
 | 深圳 | 18 |
 | 上海 | 11 |
 | 杭州 | 4 |
@@ -283,4 +284,4 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-06 17:54。仅供求职参考。*
+*数据自动采集，更新于 2026-12-07 09:34。仅供求职参考。*
