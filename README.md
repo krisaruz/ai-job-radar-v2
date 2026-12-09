@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-08 21:21 | 岗位总数: **115**
+> 更新时间: 2026-12-09 12:31 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,8 +12,8 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 18 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 24 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 39 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
@@ -39,13 +39,14 @@ _AI/Agent产品 1_
 | --- | --- | --- | --- |
 | [高级产品经理（AIOS / OS Agent方向）](https://hr.vivo.com/job-detail?_irjid=M2088102587796488194) | AI/Agent产品 | 深圳 | OS产品部 |
 
-### [商汤](jobs/商汤.md)（3 个岗位）
+### [商汤](jobs/商汤.md)（4 个岗位）
 
-_AI/Agent产品 1 / 测试开发(AI方向) 1 / Agent评测 1_
+_测试开发(AI方向) 2 / AI/Agent产品 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [测试开发工程师（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 测试开发(AI方向) | 上海 | 测试 |
+| [测试开发专家（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7717213426561632554/detail) | 测试开发(AI方向) | 广州 | 测试 |
+| [测试开发专家（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7654939204527589658/detail) | Agent评测 | 北京 | 设计 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
 
@@ -121,12 +122,13 @@ _AI/Agent产品 2 / Agent评测 2 / 大模型/AI测试 1 / 测试开发(AI方向
 | [Agent产品经理](https://zhipu-ai.jobs.feishu.cn/index/position/7543148963412904246/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 | [高级产品经理(ToB Agent方向)-北京](https://zhipu-ai.jobs.feishu.cn/index/position/7574686492305770758/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 
-### [滴滴](jobs/滴滴.md)（3 个岗位）
+### [滴滴](jobs/滴滴.md)（4 个岗位）
 
-_测试开发(AI方向) 2 / Agent评测 1_
+_测试开发(AI方向) 3 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
+| [资深服务端测试开发工程师-质量AI](https://talent.didiglobal.com/social/p/66003) | 测试开发(AI方向) | 北京 | Artificial Intelligence |
 | [资深测试开发工程师](https://talent.didiglobal.com/social/p/67618) | 测试开发(AI方向) | 北京 | Food Tech |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | AI CXaaS |
@@ -186,14 +188,6 @@ _大模型/AI测试 4_
 | [专项测试工程师（性能）](https://hr.163.com/job-detail.html?id=79560) | 大模型/AI测试 | 上海 | 质量保障中心 |
 | [资深服务端测试工程师（七日世界）](https://hr.163.com/job-detail.html?id=78046) | 大模型/AI测试 | 上海 | 质量保障中心 |
 | [高级/资深测试工程师](https://hr.163.com/job-detail.html?id=76383) | 大模型/AI测试 | 杭州 | 支付事业部 |
-
-### [网易游戏](jobs/网易游戏.md)（1 个岗位）
-
-_大模型/AI测试 1_
-
-| 岗位 | 方向 | 城市 | 部门 |
-| --- | --- | --- | --- |
-| [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
 
 ### [腾讯](jobs/腾讯.md)（20 个岗位）
 
@@ -273,14 +267,14 @@ _AI/Agent产品 2 / 测试开发(AI方向) 1 / Agent评测 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 55 |
+| 北京 | 56 |
 | 深圳 | 18 |
 | 上海 | 11 |
-| 杭州 | 4 |
-| 广州 | 3 |
+| 广州 | 4 |
+| 杭州 | 3 |
 | Shanghai | 3 |
 | 南京 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-08 21:21。仅供求职参考。*
+*数据自动采集，更新于 2026-12-09 12:31。仅供求职参考。*
