@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-13 01:04 | 岗位总数: **115**
+> 更新时间: 2026-12-13 14:21 | 岗位总数: **115**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,9 +12,9 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 24 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 23 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 19 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 38 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 39 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 34 |
 
 ## 各公司岗位
@@ -58,13 +58,12 @@ _AI/Agent产品 1_
 | --- | --- | --- | --- |
 | [用户研究AI Agent产品-抖音](https://jobs.bytedance.com/experienced/position/7637726737113975045/detail) | AI/Agent产品 |  | 设计 - 用户研究 |
 
-### [小米](jobs/小米.md)（2 个岗位）
+### [小米](jobs/小米.md)（1 个岗位）
 
-_大模型/AI测试 2_
+_大模型/AI测试 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [智能座舱OTA测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7687445609746352410/detail) | 大模型/AI测试 | 南京 | 汽车部 |
 | [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712381330793449755/detail) | 大模型/AI测试 | 南京 | 互联网业务部 |
 
 ### [小红书](jobs/小红书.md)（7 个岗位）
@@ -89,9 +88,9 @@ _测试开发(AI方向) 1_
 | --- | --- | --- | --- |
 | [AI测试开发](https://poizon.jobs.feishu.cn/index/position/7652265793619462451/detail) | 测试开发(AI方向) | 上海 | 研发 |
 
-### [快手](jobs/快手.md)（10 个岗位）
+### [快手](jobs/快手.md)（11 个岗位）
 
-_Agent评测 7 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产品 1_
+_Agent评测 8 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -99,6 +98,7 @@ _Agent评测 7 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产�
 | [商业化AI测试开发-【KSIB】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/28814) | 测试开发(AI方向) |  |  |
 | [AI 评测平台产品经理（可灵AI专项）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31740) | Agent评测 |  |  |
 | [AI美学评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31115) | Agent评测 |  |  |
+| [多模态大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31300) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29782) | Agent评测 |  |  |
 | [大模型评测算法工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30460) | Agent评测 |  |  |
@@ -279,8 +279,8 @@ _AI/Agent产品 2 / Agent评测 1_
 | 广州 | 4 |
 | 杭州 | 3 |
 | Shanghai | 3 |
-| 南京 | 2 |
+| 南京 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-13 01:04。仅供求职参考。*
+*数据自动采集，更新于 2026-12-13 14:21。仅供求职参考。*
