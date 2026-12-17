@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-17 07:09 | 岗位总数: **115**
+> 更新时间: 2026-12-17 15:52 | 岗位总数: **118**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,9 +12,9 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 37 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 39 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
@@ -59,15 +59,18 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712381330793449755/detail) | 大模型/AI测试 | 南京 | 互联网业务部 |
 
-### [小红书](jobs/小红书.md)（3 个岗位）
+### [小红书](jobs/小红书.md)（6 个岗位）
 
-_Agent评测 3_
+_Agent评测 6_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [Agent 评估与进化工程师 - Agent Evaluation & Evolution Engineer](https://job.xiaohongshu.com/social/position/21896) | Agent评测 | 北京 | 机器学习平台 |
+| [Agent 评测 Leader（通用 Harness / 评测平台）](https://job.xiaohongshu.com/social/position/23059) | Agent评测 | 北京 | 后端开发 |
 | [Dots-大模型能力评测师](https://job.xiaohongshu.com/social/position/22455) | Agent评测 | 北京 | 大模型 |
 | [【Dots】大模型评测算法工程师](https://job.xiaohongshu.com/social/position/21093) | Agent评测 | 北京 | 大模型 |
+| [社区AI评测产品经理](https://job.xiaohongshu.com/social/position/21336) | Agent评测 | 北京 | 产品经理 |
+| [资深 AI 评测岗（大模型 / Agent）](https://job.xiaohongshu.com/social/position/23153) | Agent评测 | 北京 | 大模型 |
 
 ### [得物](jobs/得物.md)（1 个岗位）
 
@@ -238,9 +241,9 @@ _Agent评测 1 / 测试开发(AI方向) 1 / 大模型/AI测试 1_
 | [平台测试开发工程师](https://lilithgames.jobs.feishu.cn/career/position/7688674315667261715/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [游戏评测负责人](https://lilithgames.jobs.feishu.cn/career/position/7709813136144566569/detail) | Agent评测 | 上海 | 战略 / 投资 |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（10 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（9 个岗位）
 
-_AI/Agent产品 4 / Agent评测 4 / 大模型/AI测试 2_
+_AI/Agent产品 4 / Agent评测 3 / 大模型/AI测试 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -249,7 +252,6 @@ _AI/Agent产品 4 / Agent评测 4 / 大模型/AI测试 2_
 | [千问事业部-AI agent评测平台产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100033200001) | Agent评测 | 北京 |  |
 | [千问事业部-AI产品用户体验评测专家-北京/杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100063100007) | Agent评测 | 北京 |  |
 | [千问事业部-agent评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100063860001) | Agent评测 | 北京 |  |
-| [千问事业部-内容安全自动化评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640025) | Agent评测 | 北京 |  |
 | [千问事业部-AIGC产品专家-北京/广州](https://talent.quark.cn/off-campus/position-detail?positionId=100048440008) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Agent产品经理-北京、杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100064940001) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
@@ -264,12 +266,13 @@ _大模型/AI测试 1 / AI/Agent产品 1_
 | [AI 测试工程师](https://01ai.jobs.feishu.cn/index/position/7686751993624807722/detail) | 大模型/AI测试 | 北京 | 互联网 / 电子 / 网游 |
 | [AI产品经理（Agent平台方向）](https://01ai.jobs.feishu.cn/index/position/7665551405742934291/detail) | AI/Agent产品 | 北京 | 产品 / 策划 / 项目 |
 
-### [面壁智能](jobs/面壁智能.md)（3 个岗位）
+### [面壁智能](jobs/面壁智能.md)（4 个岗位）
 
-_AI/Agent产品 2 / Agent评测 1_
+_AI/Agent产品 2 / 大模型/AI测试 1 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
+| [智能体QA工程师](https://modelbest.jobs.feishu.cn/career/position/7720177451431069993/detail) | 大模型/AI测试 | 上海 |  |
 | [大模型评测算法工程师](https://modelbest.jobs.feishu.cn/career/position/7691153881972410660/detail) | Agent评测 | 北京 |  |
 | [Agent 客户交付产品经理](https://modelbest.jobs.feishu.cn/career/position/7706460423302252851/detail) | AI/Agent产品 | 北京 |  |
 | [Agent 策略产品](https://modelbest.jobs.feishu.cn/career/position/7711659493369383218/detail) | AI/Agent产品 | 北京 |  |
@@ -280,9 +283,9 @@ _AI/Agent产品 2 / Agent评测 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 54 |
+| 北京 | 56 |
 | 深圳 | 17 |
-| 上海 | 10 |
+| 上海 | 11 |
 | 杭州 | 6 |
 | 广州 | 4 |
 | Shanghai | 3 |
@@ -290,4 +293,4 @@ _AI/Agent产品 2 / Agent评测 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-17 07:09。仅供求职参考。*
+*数据自动采集，更新于 2026-12-17 15:52。仅供求职参考。*
