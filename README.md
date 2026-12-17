@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-16 19:35 | 岗位总数: **119**
+> 更新时间: 2026-12-17 07:09 | 岗位总数: **115**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 41 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 37 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
@@ -51,14 +51,6 @@ _Agent评测 2 / 测试开发(AI方向) 2 / AI/Agent产品 1_
 | [大模型评测平台高级研发工程师（Agent Infra 方向）](https://hr-jobs.sensetime.com/exp/position/7719351705687296307/detail) | Agent评测 | 深圳 | 算法 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
 
-### [字节跳动](jobs/字节跳动.md)（1 个岗位）
-
-_Agent评测 1_
-
-| 岗位 | 方向 | 城市 | 部门 |
-| --- | --- | --- | --- |
-| [AI搜索大模型评测 - 抖音搜索](https://jobs.bytedance.com/experienced/position/7676367634660657461/detail) | Agent评测 |  | 运营 |
-
 ### [小米](jobs/小米.md)（1 个岗位）
 
 _大模型/AI测试 1_
@@ -67,18 +59,15 @@ _大模型/AI测试 1_
 | --- | --- | --- | --- |
 | [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712381330793449755/detail) | 大模型/AI测试 | 南京 | 互联网业务部 |
 
-### [小红书](jobs/小红书.md)（6 个岗位）
+### [小红书](jobs/小红书.md)（3 个岗位）
 
-_Agent评测 6_
+_Agent评测 3_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [Agent 评估与进化工程师 - Agent Evaluation & Evolution Engineer](https://job.xiaohongshu.com/social/position/21896) | Agent评测 | 北京 | 机器学习平台 |
-| [Agent 评测 Leader（通用 Harness / 评测平台）](https://job.xiaohongshu.com/social/position/23059) | Agent评测 | 北京 | 后端开发 |
 | [Dots-大模型能力评测师](https://job.xiaohongshu.com/social/position/22455) | Agent评测 | 北京 | 大模型 |
 | [【Dots】大模型评测算法工程师](https://job.xiaohongshu.com/social/position/21093) | Agent评测 | 北京 | 大模型 |
-| [社区AI评测产品经理](https://job.xiaohongshu.com/social/position/21336) | Agent评测 | 北京 | 产品经理 |
-| [资深 AI 评测岗（大模型 / Agent）](https://job.xiaohongshu.com/social/position/23153) | Agent评测 | 北京 | 大模型 |
 
 ### [得物](jobs/得物.md)（1 个岗位）
 
@@ -137,8 +126,8 @@ _测试开发(AI方向) 4 / Agent评测 1_
 | --- | --- | --- | --- |
 | [资深服务端测试开发工程师-质量AI](https://talent.didiglobal.com/social/p/66003) | 测试开发(AI方向) | 北京 | Artificial Intelligence |
 | [资深测试开发工程师](https://talent.didiglobal.com/social/p/67618) | 测试开发(AI方向) | 北京 | Food Tech |
-| [高级测试开发工程师](https://talent.didiglobal.com/social/p/67625) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
+| [高级测试开发工程师](https://talent.didiglobal.com/social/p/67625) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | AI CXaaS |
 
 ### [百度](jobs/百度.md)（23 个岗位）
@@ -291,7 +280,7 @@ _AI/Agent产品 2 / Agent评测 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 57 |
+| 北京 | 54 |
 | 深圳 | 17 |
 | 上海 | 10 |
 | 杭州 | 6 |
@@ -301,4 +290,4 @@ _AI/Agent产品 2 / Agent评测 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-16 19:35。仅供求职参考。*
+*数据自动采集，更新于 2026-12-17 07:09。仅供求职参考。*
