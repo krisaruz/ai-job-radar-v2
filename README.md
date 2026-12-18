@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-17 15:52 | 岗位总数: **118**
+> 更新时间: 2026-12-18 06:24 | 岗位总数: **118**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,8 +13,8 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 20 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 39 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 19 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 40 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
@@ -208,7 +208,7 @@ _Agent评测 1_
 
 ### [腾讯](jobs/腾讯.md)（18 个岗位）
 
-_AI/Agent产品 8 / Agent评测 4 / 大模型/AI测试 3 / 测试开发(AI方向) 3_
+_AI/Agent产品 8 / Agent评测 5 / 大模型/AI测试 3 / 测试开发(AI方向) 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -216,9 +216,9 @@ _AI/Agent产品 8 / Agent评测 4 / 大模型/AI测试 3 / 测试开发(AI方向
 | [腾讯云-边缘安全加速测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100399124452130816) | 大模型/AI测试 | 深圳 | CSIG |
 | [腾讯云-音视频测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100396691214745600) | 大模型/AI测试 | 深圳 | CSIG |
 | [企业微信-测试开发工程师-AI测试提效方向](http://careers.tencent.com/jobdesc.html?postId=2098283820326502400) | 测试开发(AI方向) | 广州 | WXG |
-| [大模型存储测试开发工程师（北京）](http://careers.tencent.com/jobdesc.html?postId=2100502397540548608) | 测试开发(AI方向) | 深圳 | TEG |
 | [天美J1工作室-游戏测试开发工程师-新星引力计划](http://careers.tencent.com/jobdesc.html?postId=2115285998689759232) | 测试开发(AI方向) | 深圳 | IEG |
 | [微信基础-大模型评测产品经理](http://careers.tencent.com/jobdesc.html?postId=2109847133833310208) | Agent评测 | 广州 | WXG |
+| [微信小微-大模型算法工程师-评测方向](http://careers.tencent.com/jobdesc.html?postId=2133761239074136064) | Agent评测 | 广州 | WXG |
 | [微信小程序-大模型评测工程师-智能体方向](http://careers.tencent.com/jobdesc.html?postId=2089604837229641728) | Agent评测 | 广州 | WXG |
 | [混元多模态大模型评测（北京/上海/深圳）](http://careers.tencent.com/jobdesc.html?postId=1997884330793394176) | Agent评测 | 深圳 | TEG |
 | [腾讯云-AI Infra评测高级工程师](http://careers.tencent.com/jobdesc.html?postId=2095048211722059776) | Agent评测 | 深圳 | CSIG |
@@ -268,12 +268,12 @@ _大模型/AI测试 1 / AI/Agent产品 1_
 
 ### [面壁智能](jobs/面壁智能.md)（4 个岗位）
 
-_AI/Agent产品 2 / 大模型/AI测试 1 / Agent评测 1_
+_AI/Agent产品 2 / Agent评测 1 / 大模型/AI测试 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [智能体QA工程师](https://modelbest.jobs.feishu.cn/career/position/7720177451431069993/detail) | 大模型/AI测试 | 上海 |  |
-| [大模型评测算法工程师](https://modelbest.jobs.feishu.cn/career/position/7691153881972410660/detail) | Agent评测 | 北京 |  |
+| [法律智能 - 评测产品经理](https://modelbest.jobs.feishu.cn/career/position/7720495388905802025/detail) | Agent评测 | 北京 |  |
 | [Agent 客户交付产品经理](https://modelbest.jobs.feishu.cn/career/position/7706460423302252851/detail) | AI/Agent产品 | 北京 |  |
 | [Agent 策略产品](https://modelbest.jobs.feishu.cn/career/position/7711659493369383218/detail) | AI/Agent产品 | 北京 |  |
 
@@ -284,13 +284,13 @@ _AI/Agent产品 2 / 大模型/AI测试 1 / Agent评测 1_
 | 城市 | 岗位数 |
 | --- | --- |
 | 北京 | 56 |
-| 深圳 | 17 |
+| 深圳 | 16 |
 | 上海 | 11 |
 | 杭州 | 6 |
-| 广州 | 4 |
+| 广州 | 5 |
 | Shanghai | 3 |
 | 南京 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-17 15:52。仅供求职参考。*
+*数据自动采集，更新于 2026-12-18 06:24。仅供求职参考。*
