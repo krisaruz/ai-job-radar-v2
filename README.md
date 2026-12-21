@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-21 06:58 | 岗位总数: **114**
+> 更新时间: 2026-12-21 18:38 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 16 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 41 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 43 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 31 |
 
 ## 各公司岗位
@@ -80,9 +80,9 @@ _测试开发(AI方向) 1_
 | --- | --- | --- | --- |
 | [AI测试开发](https://poizon.jobs.feishu.cn/index/position/7652265793619462451/detail) | 测试开发(AI方向) | 上海 | 研发 |
 
-### [快手](jobs/快手.md)（11 个岗位）
+### [快手](jobs/快手.md)（12 个岗位）
 
-_Agent评测 8 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产品 1_
+_Agent评测 9 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -91,6 +91,7 @@ _Agent评测 8 / 测试开发(AI方向) 1 / 大模型/AI测试 1 / AI/Agent产�
 | [AI 评测平台产品经理（可灵AI专项）](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31740) | Agent评测 |  |  |
 | [AI美学评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31115) | Agent评测 |  |  |
 | [多模态大模型评测工程师-【可灵AI专项】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/31300) | Agent评测 |  |  |
+| [多模态评测算法工程师-【可灵AI】](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33836) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/33670) | Agent评测 |  |  |
 | [大模型评测工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/29782) | Agent评测 |  |  |
 | [大模型评测算法工程师](https://zhaopin.kuaishou.cn/recruit/e/#/official/social/job-info/30460) | Agent评测 |  |  |
@@ -207,9 +208,9 @@ _Agent评测 2_
 | [LongCat-基座Agent评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977027378&highlightType=social) | Agent评测 |  |  |
 | [LongCat-基座大模型评测算法研究员（多模态、具身方向）](https://zhaopin.meituan.com/web/position/detail?jobUnionId=3848257556&highlightType=social) | Agent评测 |  |  |
 
-### [腾讯](jobs/腾讯.md)（15 个岗位）
+### [腾讯](jobs/腾讯.md)（16 个岗位）
 
-_AI/Agent产品 6 / Agent评测 5 / 大模型/AI测试 3 / 测试开发(AI方向) 1_
+_Agent评测 6 / AI/Agent产品 6 / 大模型/AI测试 3 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -218,6 +219,7 @@ _AI/Agent产品 6 / Agent评测 5 / 大模型/AI测试 3 / 测试开发(AI方向
 | [腾讯云-音视频测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100396691214745600) | 大模型/AI测试 | 深圳 | CSIG |
 | [企业微信-测试开发工程师-AI测试提效方向](http://careers.tencent.com/jobdesc.html?postId=2098283820326502400) | 测试开发(AI方向) | 广州 | WXG |
 | [微信基础-大模型评测产品经理](http://careers.tencent.com/jobdesc.html?postId=2109847133833310208) | Agent评测 | 广州 | WXG |
+| [微信小微-后台开发-评测方向](http://careers.tencent.com/jobdesc.html?postId=2130201868272578560) | Agent评测 | 广州 | WXG |
 | [微信小微-大模型算法工程师-评测方向](http://careers.tencent.com/jobdesc.html?postId=2133761239074136064) | Agent评测 | 广州 | WXG |
 | [微信小程序-大模型评测工程师-智能体方向](http://careers.tencent.com/jobdesc.html?postId=2089604837229641728) | Agent评测 | 广州 | WXG |
 | [混元多模态大模型评测（北京/上海/深圳）](http://careers.tencent.com/jobdesc.html?postId=1997884330793394176) | Agent评测 | 深圳 | TEG |
@@ -282,11 +284,11 @@ _AI/Agent产品 2 / Agent评测 1 / 大模型/AI测试 1_
 | 北京 | 54 |
 | 深圳 | 13 |
 | 上海 | 11 |
+| 广州 | 6 |
 | 杭州 | 6 |
-| 广州 | 5 |
 | Shanghai | 3 |
 | 南京 | 1 |
 
 ---
 
-*数据自动采集，更新于 2026-12-21 06:58。仅供求职参考。*
+*数据自动采集，更新于 2026-12-21 18:38。仅供求职参考。*
