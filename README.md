@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-22 07:32 | 岗位总数: **117**
+> 更新时间: 2026-12-22 16:43 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -15,7 +15,7 @@
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 16 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 45 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 31 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 30 |
 
 ## 各公司岗位
 
@@ -272,15 +272,14 @@ _大模型/AI测试 1 / AI/Agent产品 1_
 | [AI 测试工程师](https://01ai.jobs.feishu.cn/index/position/7686751993624807722/detail) | 大模型/AI测试 | 北京 | 互联网 / 电子 / 网游 |
 | [AI产品经理（Agent平台方向）](https://01ai.jobs.feishu.cn/index/position/7665551405742934291/detail) | AI/Agent产品 | 北京 | 产品 / 策划 / 项目 |
 
-### [面壁智能](jobs/面壁智能.md)（4 个岗位）
+### [面壁智能](jobs/面壁智能.md)（3 个岗位）
 
-_AI/Agent产品 2 / Agent评测 1 / 大模型/AI测试 1_
+_Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [智能体QA工程师](https://modelbest.jobs.feishu.cn/career/position/7720177451431069993/detail) | 大模型/AI测试 | 上海 |  |
 | [法律智能 - 评测产品经理](https://modelbest.jobs.feishu.cn/career/position/7720495388905802025/detail) | Agent评测 | 北京 |  |
-| [Agent 客户交付产品经理](https://modelbest.jobs.feishu.cn/career/position/7706460423302252851/detail) | AI/Agent产品 | 北京 |  |
 | [Agent 策略产品](https://modelbest.jobs.feishu.cn/career/position/7711659493369383218/detail) | AI/Agent产品 | 北京 |  |
 
 ---
@@ -289,7 +288,7 @@ _AI/Agent产品 2 / Agent评测 1 / 大模型/AI测试 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 54 |
+| 北京 | 53 |
 | 深圳 | 12 |
 | 上海 | 12 |
 | 广州 | 6 |
@@ -299,4 +298,4 @@ _AI/Agent产品 2 / Agent评测 1 / 大模型/AI测试 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-22 07:32。仅供求职参考。*
+*数据自动采集，更新于 2026-12-22 16:43。仅供求职参考。*
