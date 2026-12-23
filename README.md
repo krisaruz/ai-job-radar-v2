@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-23 07:05 | 岗位总数: **116**
+> 更新时间: 2026-12-23 16:28 | 岗位总数: **119**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,10 +12,10 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 27 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 17 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 44 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 30 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 31 |
 
 ## 各公司岗位
 
@@ -200,13 +200,15 @@ _大模型/AI测试 5_
 | [高级/资深测试工程师](https://hr.163.com/job-detail.html?id=76383) | 大模型/AI测试 | 杭州 | 支付事业部 |
 | [高级测试工程师(烈酷）](https://hr.163.com/job-detail.html?id=80557) | 大模型/AI测试 | 杭州 | 易酷工作室 |
 
-### [网易游戏](jobs/网易游戏.md)（1 个岗位）
+### [网易游戏](jobs/网易游戏.md)（3 个岗位）
 
-_大模型/AI测试 1_
+_大模型/AI测试 3_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [高级测试工程师(烈酷）](https://hr.163.com/job-detail.html?id=80557) | 大模型/AI测试 | 杭州 | 易酷工作室 |
+| [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
+| [专项测试工程师（性能）](https://hr.163.com/job-detail.html?id=79560) | 大模型/AI测试 | 上海 | 质量保障中心 |
+| [资深服务端测试工程师（七日世界）](https://hr.163.com/job-detail.html?id=78046) | 大模型/AI测试 | 上海 | 质量保障中心 |
 
 ### [美团](jobs/美团.md)（1 个岗位）
 
@@ -249,9 +251,9 @@ _Agent评测 1 / 测试开发(AI方向) 1 / 大模型/AI测试 1_
 | [平台测试开发工程师](https://lilithgames.jobs.feishu.cn/career/position/7688674315667261715/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [游戏评测负责人](https://lilithgames.jobs.feishu.cn/career/position/7709813136144566569/detail) | Agent评测 | 上海 | 战略 / 投资 |
 
-### [阿里巴巴](jobs/阿里巴巴.md)（7 个岗位）
+### [阿里巴巴](jobs/阿里巴巴.md)（8 个岗位）
 
-_AI/Agent产品 4 / Agent评测 3_
+_AI/Agent产品 5 / Agent评测 3_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
@@ -259,6 +261,7 @@ _AI/Agent产品 4 / Agent评测 3_
 | [千问事业部-AI产品用户体验评测专家-北京/杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100063100007) | Agent评测 | 北京 |  |
 | [千问事业部-agent评测专家-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100063860001) | Agent评测 | 北京 |  |
 | [千问事业部-AIGC产品专家-北京/广州](https://talent.quark.cn/off-campus/position-detail?positionId=100048440008) | AI/Agent产品 | 北京 |  |
+| [千问事业部-千问Agent 产品专家-AI 办公场景-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100018640019) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Agent产品经理-北京、杭州](https://talent.quark.cn/off-campus/position-detail?positionId=100064940001) | AI/Agent产品 | 北京 |  |
 | [千问事业部-千问Go-Agent 垂类产品经理-北京](https://talent.quark.cn/off-campus/position-detail?positionId=100055940003) | AI/Agent产品 | 北京 |  |
 | [千问事业部-用户产品经理-Agent](https://talent.quark.cn/off-campus/position-detail?positionId=100055960003) | AI/Agent产品 | 北京 |  |
@@ -288,8 +291,8 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 53 |
-| 上海 | 13 |
+| 北京 | 54 |
+| 上海 | 15 |
 | 深圳 | 12 |
 | 广州 | 6 |
 | 杭州 | 6 |
@@ -298,4 +301,4 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-23 07:05。仅供求职参考。*
+*数据自动采集，更新于 2026-12-23 16:28。仅供求职参考。*
