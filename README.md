@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-24 16:23 | 岗位总数: **119**
+> 更新时间: 2026-12-25 16:26 | 岗位总数: **119**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,10 +12,10 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 17 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 44 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 32 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
 
 ## 各公司岗位
 
@@ -54,13 +54,13 @@ _Agent评测 2 / 大模型/AI测试 2 / 测试开发(AI方向) 1 / AI/Agent产�
 
 ### [字节跳动](jobs/字节跳动.md)（3 个岗位）
 
-_Agent评测 1 / 测试开发(AI方向) 1 / AI/Agent产品 1_
+_AI/Agent产品 2 / 测试开发(AI方向) 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [高级AI测试开发工程师-番茄小说](https://jobs.bytedance.com/experienced/position/7651525297135585541/detail) | 测试开发(AI方向) |  | 研发 - 测试 |
-| [大模型评测工程师-Data（北京/上海）](https://jobs.bytedance.com/experienced/position/7657772613481236789/detail) | Agent评测 |  | 研发 - 后端 |
 | [AI Agent研发工程师（记忆&自进化）-产品研发和工程架构](https://jobs.bytedance.com/experienced/position/7633442786261043461/detail) | AI/Agent产品 |  | 研发 - 后端 |
+| [用户研究AI Agent产品-抖音](https://jobs.bytedance.com/experienced/position/7637726737113975045/detail) | AI/Agent产品 |  | 设计 - 用户研究 |
 
 ### [小米](jobs/小米.md)（1 个岗位）
 
@@ -210,21 +210,21 @@ _大模型/AI测试 3_
 | [专项测试工程师（性能）](https://hr.163.com/job-detail.html?id=79560) | 大模型/AI测试 | 上海 | 质量保障中心 |
 | [资深服务端测试工程师（七日世界）](https://hr.163.com/job-detail.html?id=78046) | 大模型/AI测试 | 上海 | 质量保障中心 |
 
-### [美团](jobs/美团.md)（1 个岗位）
+### [美团](jobs/美团.md)（2 个岗位）
 
-_Agent评测 1_
-
-| 岗位 | 方向 | 城市 | 部门 |
-| --- | --- | --- | --- |
-| [AI评测工程师](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4786797684&highlightType=social) | Agent评测 |  |  |
-
-### [腾讯](jobs/腾讯.md)（16 个岗位）
-
-_Agent评测 6 / AI/Agent产品 6 / 大模型/AI测试 3 / 测试开发(AI方向) 1_
+_Agent评测 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [大模型测试工程师（北京/深圳）](http://careers.tencent.com/jobdesc.html?postId=2079125521983254528) | 大模型/AI测试 | 北京 | TEG |
+| [LongCat-基座Agent评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977027378&highlightType=social) | Agent评测 |  |  |
+| [酒旅AI评测产品经理](https://zhaopin.meituan.com/web/position/detail?jobUnionId=5027387183&highlightType=social) | Agent评测 |  |  |
+
+### [腾讯](jobs/腾讯.md)（15 个岗位）
+
+_Agent评测 6 / AI/Agent产品 6 / 大模型/AI测试 2 / 测试开发(AI方向) 1_
+
+| 岗位 | 方向 | 城市 | 部门 |
+| --- | --- | --- | --- |
 | [腾讯云-边缘安全加速测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100399124452130816) | 大模型/AI测试 | 深圳 | CSIG |
 | [腾讯云-音视频测试工程师（测试agent开发方向）](http://careers.tencent.com/jobdesc.html?postId=2100396691214745600) | 大模型/AI测试 | 深圳 | CSIG |
 | [企业微信-测试开发工程师-AI测试提效方向](http://careers.tencent.com/jobdesc.html?postId=2098283820326502400) | 测试开发(AI方向) | 广州 | WXG |
@@ -291,7 +291,7 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 | 城市 | 岗位数 |
 | --- | --- |
-| 北京 | 53 |
+| 北京 | 52 |
 | 上海 | 15 |
 | 深圳 | 12 |
 | 广州 | 6 |
@@ -301,4 +301,4 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-24 16:23。仅供求职参考。*
+*数据自动采集，更新于 2026-12-25 16:26。仅供求职参考。*
