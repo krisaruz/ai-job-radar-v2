@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-26 15:47 | 岗位总数: **118**
+> 更新时间: 2026-12-27 07:06 | 岗位总数: **117**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -15,7 +15,7 @@
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
 | 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 17 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 43 |
-| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 33 |
+| AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 32 |
 
 ## 各公司岗位
 
@@ -52,14 +52,13 @@ _Agent评测 2 / 大模型/AI测试 2 / 测试开发(AI方向) 1 / AI/Agent产�
 | [大模型评测平台高级研发工程师（Agent Infra 方向）](https://hr-jobs.sensetime.com/exp/position/7719351705687296307/detail) | Agent评测 | 深圳 | 算法 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
 
-### [字节跳动](jobs/字节跳动.md)（3 个岗位）
+### [字节跳动](jobs/字节跳动.md)（2 个岗位）
 
-_AI/Agent产品 2 / 测试开发(AI方向) 1_
+_测试开发(AI方向) 1 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [高级AI测试开发工程师-番茄小说](https://jobs.bytedance.com/experienced/position/7651525297135585541/detail) | 测试开发(AI方向) |  | 研发 - 测试 |
-| [AI Agent研发工程师（记忆&自进化）-产品研发和工程架构](https://jobs.bytedance.com/experienced/position/7633442786261043461/detail) | AI/Agent产品 |  | 研发 - 后端 |
 | [用户研究AI Agent产品-抖音](https://jobs.bytedance.com/experienced/position/7637726737113975045/detail) | AI/Agent产品 |  | 设计 - 用户研究 |
 
 ### [小米](jobs/小米.md)（1 个岗位）
@@ -300,4 +299,4 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-26 15:47。仅供求职参考。*
+*数据自动采集，更新于 2026-12-27 07:06。仅供求职参考。*
