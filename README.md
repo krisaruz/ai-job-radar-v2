@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-28 19:52 | 岗位总数: **115**
+> 更新时间: 2026-12-29 08:10 | 岗位总数: **116**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -12,9 +12,9 @@
 
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
-| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 25 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 15 |
-| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 43 |
+| 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 16 |
+| Agent评测 | Agent/大模型效果评测、Benchmark建设 | 42 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 32 |
 
 ## 各公司岗位
@@ -60,12 +60,13 @@ _AI/Agent产品 1_
 | --- | --- | --- | --- |
 | [高级技术产品经理（创作Agent架构方向） - 抖音效果与创作](https://jobs.bytedance.com/experienced/position/7573626687053842741/detail) | AI/Agent产品 |  | 产品 - 产品经理 |
 
-### [小米](jobs/小米.md)（1 个岗位）
+### [小米](jobs/小米.md)（2 个岗位）
 
-_大模型/AI测试 1_
+_大模型/AI测试 2_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
+| [智能座舱视觉测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7695988970920773931/detail) | 大模型/AI测试 | 南京 | 汽车部 |
 | [测试工程师](https://xiaomi.jobs.f.mioffice.cn/index/position/7712381330793449755/detail) | 大模型/AI测试 | 南京 | 互联网业务部 |
 
 ### [小红书](jobs/小红书.md)（7 个岗位）
@@ -132,12 +133,13 @@ _AI/Agent产品 2 / Agent评测 2 / 大模型/AI测试 1 / 测试开发(AI方向
 | [Agent产品经理](https://zhipu-ai.jobs.feishu.cn/index/position/7543148963412904246/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 | [高级产品经理(ToB Agent方向)-北京](https://zhipu-ai.jobs.feishu.cn/index/position/7574686492305770758/detail) | AI/Agent产品 | 北京 | 互联网 / 电子 / 网游 |
 
-### [滴滴](jobs/滴滴.md)（3 个岗位）
+### [滴滴](jobs/滴滴.md)（4 个岗位）
 
-_测试开发(AI方向) 2 / Agent评测 1_
+_测试开发(AI方向) 3 / Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
+| [资深质量工程师（AI Agent 自动化测试方向）](https://talent.didiglobal.com/social/p/68022) | 测试开发(AI方向) | 杭州 | 技术研发中心 |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/65812) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [高级测试开发工程师](https://talent.didiglobal.com/social/p/67625) | 测试开发(AI方向) | 杭州 | ABC平台 |
 | [评测标准分析师（AI客服）](https://talent.didiglobal.com/social/p/67414) | Agent评测 | 北京 | AI CXaaS |
@@ -206,14 +208,6 @@ _大模型/AI测试 3_
 | [专项测试工程师（性能 杭州）](https://hr.163.com/job-detail.html?id=80087) | 大模型/AI测试 | 杭州 | 质量保障中心 |
 | [专项测试工程师（性能）](https://hr.163.com/job-detail.html?id=79560) | 大模型/AI测试 | 上海 | 质量保障中心 |
 | [资深服务端测试工程师（七日世界）](https://hr.163.com/job-detail.html?id=78046) | 大模型/AI测试 | 上海 | 质量保障中心 |
-
-### [美团](jobs/美团.md)（1 个岗位）
-
-_Agent评测 1_
-
-| 岗位 | 方向 | 城市 | 部门 |
-| --- | --- | --- | --- |
-| [LongCat-基座Agent评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977027378&highlightType=social) | Agent评测 |  |  |
 
 ### [腾讯](jobs/腾讯.md)（15 个岗位）
 
@@ -290,11 +284,11 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 | 北京 | 51 |
 | 上海 | 15 |
 | 深圳 | 12 |
+| 杭州 | 7 |
 | 广州 | 6 |
-| 杭州 | 6 |
 | Shanghai | 3 |
-| 南京 | 1 |
+| 南京 | 2 |
 
 ---
 
-*数据自动采集，更新于 2026-12-28 19:52。仅供求职参考。*
+*数据自动采集，更新于 2026-12-29 08:10。仅供求职参考。*
