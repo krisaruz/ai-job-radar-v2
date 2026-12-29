@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-29 08:10 | 岗位总数: **116**
+> 更新时间: 2026-12-29 17:13 | 岗位总数: **115**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -13,7 +13,7 @@
 | 方向 | 说明 | 岗位数 |
 | --- | --- | --- |
 | 大模型/AI测试 | 大模型评测、算法测试、AI质量保障 | 26 |
-| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 16 |
+| 测试开发(AI方向) | AI方向的测试开发、评测平台、自动化框架 | 15 |
 | Agent评测 | Agent/大模型效果评测、Benchmark建设 | 42 |
 | AI/Agent产品 | AI策略产品、Agent产品、AIGC产品 | 32 |
 
@@ -39,15 +39,14 @@ _AI/Agent产品 1_
 | --- | --- | --- | --- |
 | [高级产品经理（AIOS / OS Agent方向）](https://hr.vivo.com/job-detail?_irjid=M2088102587796488194) | AI/Agent产品 | 深圳 | OS产品部 |
 
-### [商汤](jobs/商汤.md)（6 个岗位）
+### [商汤](jobs/商汤.md)（5 个岗位）
 
-_Agent评测 2 / 大模型/AI测试 2 / 测试开发(AI方向) 1 / AI/Agent产品 1_
+_Agent评测 2 / 大模型/AI测试 2 / AI/Agent产品 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
 | [测试专家（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7717213426561632554/detail) | 大模型/AI测试 | 广州 | 测试 |
 | [测试专家（车舱软件）](https://hr-jobs.sensetime.com/exp/position/7657060983391242559/detail) | 大模型/AI测试 | 上海 | 测试 |
-| [测试开发工程师](https://hr-jobs.sensetime.com/exp/position/7722324252459845951/detail) | 测试开发(AI方向) | 上海 | 测试 |
 | [AI美学评测工程师](https://hr-jobs.sensetime.com/exp/position/7654939204527589658/detail) | Agent评测 | 北京 | 设计 |
 | [大模型评测平台高级研发工程师（Agent Infra 方向）](https://hr-jobs.sensetime.com/exp/position/7719351705687296307/detail) | Agent评测 | 深圳 | 算法 |
 | [Agent产品经理，企业助手](https://hr-jobs.sensetime.com/exp/position/7678707491991882010/detail) | AI/Agent产品 | 上海 | 产品经理 |
@@ -282,7 +281,7 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 | 城市 | 岗位数 |
 | --- | --- |
 | 北京 | 51 |
-| 上海 | 15 |
+| 上海 | 14 |
 | 深圳 | 12 |
 | 杭州 | 7 |
 | 广州 | 6 |
@@ -291,4 +290,4 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-29 08:10。仅供求职参考。*
+*数据自动采集，更新于 2026-12-29 17:13。仅供求职参考。*
