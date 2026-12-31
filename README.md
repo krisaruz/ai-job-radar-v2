@@ -1,6 +1,6 @@
 # AI 岗位雷达
 
-> 更新时间: 2026-12-31 07:54 | 岗位总数: **117**
+> 更新时间: 2026-12-31 17:14 | 岗位总数: **117**
 
 自动追踪大模型测试 / AI测试 / Agent评测 / 测试开发(AI方向) / AI产品 相关岗位。
 
@@ -215,7 +215,7 @@ _Agent评测 1_
 
 | 岗位 | 方向 | 城市 | 部门 |
 | --- | --- | --- | --- |
-| [客服大模型评测产品](https://zhaopin.meituan.com/web/position/detail?jobUnionId=5015775163&highlightType=social) | Agent评测 |  |  |
+| [LongCat-基座Agent评测分析算法研究员](https://zhaopin.meituan.com/web/position/detail?jobUnionId=4977027378&highlightType=social) | Agent评测 |  |  |
 
 ### [腾讯](jobs/腾讯.md)（15 个岗位）
 
@@ -299,4 +299,4 @@ _Agent评测 1 / 大模型/AI测试 1 / AI/Agent产品 1_
 
 ---
 
-*数据自动采集，更新于 2026-12-31 07:54。仅供求职参考。*
+*数据自动采集，更新于 2026-12-31 17:14。仅供求职参考。*
